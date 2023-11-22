@@ -1,0 +1,1 @@
+Det her er et projekt til OOP, workshop sprint. 
